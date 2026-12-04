@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MEMs — Military Equipment &amp; Maintenance Management</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">MEM<span>s</span></div>
+          <div class="brand-sub">Equipment &amp; Maintenance</div>
+        </div>
+
+        <nav id="nav" class="nav"></nav>
+
+        <div class="sidebar-foot">
+          <div class="dot-live"></div>
+          <span>System online</span>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <h1 id="pageTitle">Dashboard</h1>
+            <p id="pageSub" class="muted">Operational overview of equipment, personnel and maintenance</p>
+          </div>
+          <div class="topbar-actions">
+            <input id="search" class="search" type="search" placeholder="Search records…" hidden />
+            <button id="newRecord" class="btn btn-primary" hidden>+ New record</button>
+          </div>
+        </header>
+
+        <section id="dashboard" class="view"></section>
+        <section id="table-view" class="view" hidden>
+          <div id="tableMeta" class="table-meta"></div>
+          <div class="table-wrap">
+            <table id="dataTable">
+              <thead></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <p id="emptyState" class="empty" hidden>No records match.</p>
+        </section>
+      </main>
+    </div>
+
+    <div id="modal" class="modal" hidden>
+      <div class="modal-card">
+        <div class="modal-head">
+          <h2 id="modalTitle">Record</h2>
+          <button id="modalClose" class="icon-btn" aria-label="Close">✕</button>
+        </div>
+        <form id="recordForm" class="form"></form>
+        <p id="formError" class="form-error" hidden></p>
+        <div class="modal-foot">
+          <button id="cancelBtn" class="btn" type="button">Cancel</button>
+          <button id="saveBtn" class="btn btn-primary" type="button">Save record</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast" hidden></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

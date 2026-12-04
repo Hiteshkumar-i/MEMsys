@@ -1,0 +1,16 @@
+{
+  "name": "memms-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Military Equipment & Maintenance Management System - backend API (Express + MySQL)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mysql2": "^3.26.1"
+  }
+}
